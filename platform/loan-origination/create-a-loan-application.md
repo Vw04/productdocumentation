@@ -62,33 +62,11 @@ Save a draft if you are not ready. When it looks right, submit the initial appli
 <!-- TODO: confirm label for saving a draft and submitting -->
 <!-- SCREENSHOT: lo-14-initial-review.png | Initial application review screen -->
 {% endstep %}
-{% step %}
-### Respond to disclosures and conditions
-
-After the initial submission, Homium sends disclosures. Follow them through, then upload the borrower documents and application documents that Homium asks for.
-
-<!-- SCREENSHOT: lo-15-documents-upload.png | Documents upload screen -->
-{% endstep %}
-{% step %}
-### Complete the appraisal step
-
-Follow the prompts for the appraisal when it appears on the loan.
-
-<!-- TODO: confirm what the originator does for appraisal -->
-<!-- SCREENSHOT: lo-16-appraisal.png | Appraisal step on the loan -->
-{% endstep %}
-{% step %}
-### Submit the final application
-
-When everything is complete, submit the final application.
-
-<!-- SCREENSHOT: lo-17-final-submission.png | Final submission screen -->
-{% endstep %}
 {% endstepper %}
 
 ## What happens next
 
-Homium reviews the final submission and moves the loan toward closing. For the full flow, see the [Overview](overview.md). To check where a loan stands, see [Loan Statuses](loan-statuses.md).
+After the initial submission, Homium reviews the application. For what happens from there, see [After you submit](overview.md#after-you-submit). To check where a loan stands, see [Loan Statuses](loan-statuses.md).
 
 ## Common issues
 

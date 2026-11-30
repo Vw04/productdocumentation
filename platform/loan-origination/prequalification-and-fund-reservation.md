@@ -1,5 +1,5 @@
 ---
-description: Submit a prequalification and reserve for a loan.
+description: Submit a prequalification and reserve program funds for a loan.
 ---
 
 # Prequalification and Fund Reservation

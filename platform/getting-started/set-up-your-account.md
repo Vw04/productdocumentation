@@ -32,6 +32,8 @@ Add a second step to your login. You will use it every time you sign in.
 
 ## Loan Officers: verify your identity
 
+<!-- TODO: confirm when Loan Officers complete SecuritizeID relative to password and 2FA setup, and reorder sections if needed -->
+
 {% hint style="info" %}
 This step applies to Loan Officers only. Members skip it. Loan Officers, follow [SecuritizeID Identity Verification](securitize-id-verification.md) before you continue.
 {% endhint %}
@@ -44,7 +46,7 @@ The Homium team approves every new account. Until then, you may see a pending me
 
 Go to the Homium login page and sign in with your email and password. Enter your 2FA code when asked.
 
-After you sign in, you land on your home page. The breadcrumb at the top reads Home / Guild Mortgage / Applications / [loan number] when you open a loan.
+After you sign in, you land on your home page.
 
 <!-- TODO: confirm login URL and landing page name -->
 <!-- SCREENSHOT: gs-04-first-login.png | Home page after first login -->

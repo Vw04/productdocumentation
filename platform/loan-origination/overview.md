@@ -22,8 +22,8 @@ This page is for orientation. For steps, use the how-to pages in this section.
 
 ## Who does what
 
-* **Loan Officer.** Owns the loan. Starts it, submits it, and answers questions on it.
-* **Member.** Processors and support staff. Works on the loan based on the access Homium assigns.
+* **Loan Officer.** Owns the loan.
+* **Member.** Processors and support staff. Can start, edit, or submit loans if Homium has given them that access.
 * **Homium.** Reviews submissions and moves the loan forward at each stage.
 
 ## Loan ownership and drafts
@@ -36,12 +36,15 @@ What you can do on a loan depends on your access level: View Only, Can Edit, or 
 
 <!-- NOTE: post-submission workflow may change; keep this section high-level -->
 
-**Disclosures.** Homium sends the disclosures after the initial submission. The borrower reviews them and responds.
+**Disclosures.** Disclosures go out after the initial submission.
+<!-- TODO: confirm who sends disclosures and how the borrower receives and signs them -->
 
-**Conditions and documents.** Homium lists what is still needed. The Loan Officer or Member uploads the documents.
+**Conditions and documents.** Homium lists any items still needed. The Loan Officer or a Member uploads them on the loan.
 
-**Appraisal.** The appraisal is ordered and completed. Homium tracks it and the originator is told when it is done.
+**Appraisal.** The appraisal is added to the loan and reviewed.
+<!-- TODO: confirm who orders and uploads the appraisal in v2, and review timing -->
 
-**Final submission.** The Loan Officer or Member submits the completed file for final review.
+**Final submission.** The completed file is submitted for final review.
 
-**Closing.** Homium prepares the closing package. The originator and borrower complete closing.
+**Closing.** The loan moves to closing once final review is complete.
+<!-- TODO: confirm closing package and who prepares it -->
