@@ -29,6 +29,24 @@ There are two starting points:
 * **A new application.** For programs without prequalification conditions, you go straight to the application.
 
 <!-- TODO: confirm the label and location of the action that creates the application from a qualified loan -->
+
+The **Create New Application** dialog has three steps: **Loan Program**, **Property**, and **Loan Details**.
+
+**Loan Program.** Choose a **Loan Product**. Then choose a loan type under **Select Loan Type**. Programs with prequalification conditions show **Prequalification Required**. Select **Next**.
+
+<figure><img src="../.gitbook/assets/lo-09a-create-loan-program.png" alt="Create New Application dialog on the Loan Program step"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/lo-09b-create-program-list.png" alt="Loan type list with Prequalification Required labels, program names hidden"><figcaption></figcaption></figure>
+
+**Property.** Enter **First Name**, **Middle Name**, and **Last Name**. A MISMO upload later replaces the name with the name on the file. Select the **State** and **County** of the property. Select **Next**.
+
+<figure><img src="../.gitbook/assets/lo-09c-create-property.png" alt="Create New Application dialog on the Property step"><figcaption></figcaption></figure>
+
+**Loan Details.** Fill in **Estimated Purchase Price**, **Estimated First Mortgage Amount**, **Loan Amount**, **Borrower Contribution Amount**, **Estimated Additional Financing**, and **Monthly Household Income**. Select **Create Prequalification**.
+
+<figure><img src="../.gitbook/assets/lo-09d-create-loan-details.png" alt="Create New Application dialog on the Loan Details step"><figcaption></figcaption></figure>
+
+<!-- TODO: confirm the final button label for programs without prequalification conditions -->
 {% endstep %}
 {% step %}
 ### Upload the loan file (MISMO)

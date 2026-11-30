@@ -17,7 +17,9 @@ Have these ready:
 
 ## Register
 
-Open your invite link. Enter your account information on the registration screen.
+Open your invite link. On the Securitize login page, select **Sign up** if you don't have a Securitize iD account. If you do, log in with your email and password. Then enter your account information on the registration screen.
+
+<figure><img src="../.gitbook/assets/gs-05a-securitize-login.png" alt="Securitize login page with email, password, and Sign up link"><figcaption></figcaption></figure>
 
 <!-- TODO: confirm field labels -->
 <!-- TODO: confirm Register comes after Begin Securitize KYC -->

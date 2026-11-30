@@ -10,7 +10,15 @@ description: Accept your invite, secure your account, and log in for the first t
 
 Open the invite email. Select **Set up your account**. If the button doesn't work, copy the link from the email into your browser.
 
-<figure><img src="../.gitbook/assets/gs-01-invite-email.png" alt="Invite email with a Set up your account button"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/gs-01-invite-email.png" alt="Loan Officer invite email with a Set up your account button"><figcaption>Loan Officers: this is what your invite looks like.</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gs-01b-invite-email-member.png" alt="Standard user invite email with a Set up your account button"><figcaption>Branch staff members: this is what your view looks like.</figcaption></figure>
+
+## Accept the terms
+
+The first page is **Review and accept**. Open **Terms of Service** and **Privacy Policy** and review each one. Select **I have read and agree to the Terms of Service and Privacy Policy**. Then select **Continue**.
+
+<figure><img src="../.gitbook/assets/gs-01a-terms.png" alt="Review and accept page with terms links and agreement checkbox"><figcaption></figcaption></figure>
 
 ## Create your password
 
@@ -21,12 +29,12 @@ On the **Set up your account** page, enter a password in **Password** and again 
 * 1 number
 * At least 8 characters
 
-Under **Confirm your details**, fill in **First name**, **Last name**, **Phone**, **Title**, **Timezone**, and **NMLS #**. Fields with a red asterisk are required. Select **Continue** when you are done.
+Under **Confirm your details**, fill in **First name**, **Last name**, **Phone**, **Title**, **Timezone**, and **NMLS #** (Loan Officers only). Members do not see **NMLS #**. Fields with a red asterisk are required. Select **Continue** when you are done.
 
-<!-- TODO: confirm whether Members see the NMLS # field -->
-<!-- TODO: confirm the terms step that comes before this page (the progress bar shows Terms before Profile) -->
 
-<figure><img src="../.gitbook/assets/gs-02-create-password.png" alt="Set up your account page with password and details fields"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/gs-02-create-password.png" alt="Loan Officer set up page with password and details fields, including NMLS #"><figcaption>Loan Officers: this is what your page looks like.</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gs-02b-create-password-member.png" alt="Standard user set up page with password and details fields, without NMLS #"><figcaption>Branch staff members: this is what your view looks like.</figcaption></figure>
 
 ## Loan Officers: verify your identity
 
