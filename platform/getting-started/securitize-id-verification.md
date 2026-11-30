@@ -20,6 +20,7 @@ Have these ready:
 Open your invite link. Enter your account information on the registration screen.
 
 <!-- TODO: confirm field labels -->
+<!-- TODO: confirm Register comes after Begin Securitize KYC -->
 <!-- SCREENSHOT: gs-05-securitize-register.png | SecuritizeID registration screen -->
 
 ## Verify your email
@@ -37,9 +38,12 @@ Approve the request that lets Homium use your verified identity.
 
 ## Verify your identity
 
-Confirm your phone number by SMS. Upload a photo of your driver's license or passport. Then complete the liveness check with your camera.
+After you create your password, you see **Verify your identity and credentials**. On the **Identity verification (KYC)** card, select **Begin Securitize KYC**.
 
-When you finish, return to [Set Up Your Account](set-up-your-account.md) to continue with Homium approval.
+When you create your Securitize account, choose **Individual**, not Institution. Securitize asks you to upload an ID and take a quick selfie.
 
-<!-- TODO: confirm identity verification steps and any processing time -->
-<!-- SCREENSHOT: gs-08-verify-identity.png | Identity verification screen -->
+You can sign out and come back at any time. When you finish, return to [Set Up Your Account](set-up-your-account.md) to continue with Homium approval.
+
+<!-- TODO: confirm the screens after Begin Securitize KYC (SMS check, ID upload, liveness check) and how you return to Homium -->
+
+<figure><img src="../.gitbook/assets/gs-08-verify-identity.png" alt="Verify your identity page with a Begin Securitize KYC button"><figcaption></figcaption></figure>

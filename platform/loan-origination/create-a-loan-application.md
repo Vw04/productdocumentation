@@ -9,7 +9,7 @@ description: Create a loan application and submit it for review.
 ## Before you start
 
 * You have Can Edit or Full Access on the branch.
-* You have the borrower's MISMO file, or an accepted prequalification.
+* You have the borrower's MISMO file, or a qualified loan from the prequalification stage.
 * You know which Loan Officer will own the loan. Every loan belongs to one Loan Officer and one branch.
 * Loans can't be deleted. You can save a draft before the initial submission.
 
@@ -19,10 +19,16 @@ description: Create a loan application and submit it for review.
 {% step %}
 ### Start the application
 
-Create a new application from an accepted prequalification, or start a new one.
+On the **Applications** page, select **Create New Application**. You start every loan this way.
 
-<!-- TODO: confirm labels for both starting points -->
-<!-- SCREENSHOT: lo-09-start-application.png | Start application screen -->
+<figure><img src="../.gitbook/assets/lo-09-start-application.png" alt="Applications page with the Create New Application button highlighted"><figcaption></figcaption></figure>
+
+There are two starting points:
+
+* **A qualified loan from the prequalification stage.** For programs with prequalification conditions, the loan begins in a prequalification stage and moves to qualified once those conditions are met. After that, the Loan Officer creates the loan application from it. See [Prequalification and Fund Reservation](prequalification-and-fund-reservation.md).
+* **A new application.** For programs without prequalification conditions, you go straight to the application.
+
+<!-- TODO: confirm the label and location of the action that creates the application from a qualified loan -->
 {% endstep %}
 {% step %}
 ### Upload the loan file (MISMO)
