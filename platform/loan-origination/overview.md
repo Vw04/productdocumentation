@@ -10,13 +10,12 @@ This page is for orientation. For steps, use the how-to pages in this section.
 
 ## Workflow at a glance
 
-1. Prequalification and fund reservation
-2. Application
-3. Disclosures
-4. Conditions and documents
-5. Appraisal
-6. Final submission
-7. Closing
+1. Start a new loan
+2. Prequalification and Homium approval (only if the program requires it)
+3. Initial application
+4. Appraisal and documents
+5. Final submission (Final Application Review, Confirm and Submit)
+6. Closing
 
 ## Who does what
 
@@ -32,12 +31,15 @@ What you can do on a loan depends on your access level: View Only, Can Edit, or 
 
 ## After you submit
 
-**Disclosures:** Disclosures go out after the initial submission.
+<!-- NOTE: post-submission workflow may change; keep this section high-level -->
 
-**Conditions and documents:** Homium lists any items still needed. The Loan Officer or a Member uploads them on the loan.
+**Initial application:** Homium reviews the initial submission. Disclosures go out after it.
+<!-- TODO: confirm who sends disclosures and how the borrower receives and signs them -->
 
-**Appraisal:** The appraisal is added to the loan and reviewed.
+**Appraisal and documents:** Homium lists any items still needed. The Loan Officer or a Member uploads them on the loan. The appraisal is added to the loan and reviewed.
+<!-- TODO: confirm who orders and uploads the appraisal in v2, and review timing -->
 
 **Final submission:** The completed file is submitted for final review.
 
 **Closing:** The loan moves to closing once final review is complete.
+<!-- TODO: confirm closing package and who prepares it -->
