@@ -23,7 +23,7 @@ This phase applies only to programs with prequalification conditions. For other 
 | **Documents Upload** | Add supporting documents. |
 | **Prequalification Review** | Check the loan overview and submit. |
 
-Once the loan is qualified, the Loan Officer creates the loan application from it. See [Prequalification and Fund Reservation](prequalification-and-fund-reservation.md).
+After you submit, Homium reviews and approves the prequalification. Then select **Create application** to start the application. See [Prequalification](create-a-loan-application.md#prequalification).
 
 ## Application
 
