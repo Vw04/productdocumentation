@@ -1,15 +1,15 @@
 ---
-description: What each loan status means and who acts next.
+description: What each loan phase means and who acts next.
 ---
 
-# Loan Statuses
+# Loan Phases
 
 **Who this is for:** All users
 
-This page lists each loan status, what it means, and who acts next.
+This page lists each loan phase, what it means, and who acts next.
 
-<!-- TODO: status list from v2
-| Status | What it means | Who acts next |
+<!-- TODO: phase list from v2
+| Phase | What it means | Who acts next |
 | --- | --- | --- |
 | Draft | Example only. Loan saved before initial submission. | Loan Officer or Member |
 | Submitted | Example only. Loan sent to Homium for review. | Homium |

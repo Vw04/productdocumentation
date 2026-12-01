@@ -6,13 +6,17 @@ description: Accept your invite, secure your account, and log in for the first t
 
 **Who this is for:** All users (Loan Officers and Members)
 
+Setup has three steps for Loan Officers: **Terms**, **Profile**, and **Verification**. Members see two: **Terms** and **Profile**.
+
 ## Accept your invite
 
 Open the invite email. Select **Set up your account**. If the button doesn't work, copy the link from the email into your browser.
 
 <figure><img src="../.gitbook/assets/gs-01-invite-email.png" alt="Loan Officer invite email with a Set up your account button"><figcaption>Loan Officers: this is what your invite looks like.</figcaption></figure>
 
-<figure><img src="../.gitbook/assets/gs-01b-invite-email-member.png" alt="Standard user invite email with a Set up your account button"><figcaption>Branch staff members: this is what your view looks like.</figcaption></figure>
+<figure><img src="../.gitbook/assets/gs-01b-invite-email-member.png" alt="Standard user invite email with a Set up your account button"><figcaption>Branch staff members: this is what your invite looks like.</figcaption></figure>
+
+The link expires and works only once. If it has expired, email support@homium.io for a new invite.
 
 ## Accept the terms
 
@@ -38,11 +42,18 @@ Under **Confirm your details**, fill in **First name**, **Last name**, **Phone**
 
 ## Loan Officers: verify your identity
 
+On the **Verification** step, two checks run before your account goes live.
+
+* **NMLS license & sponsorship.** Homium verifies your NMLS record and state licenses with the federal registry. This is usually done within 24 hours. You don't need to do anything.
+* **Identity verification (KYC).** You complete this with Securitize. Select **Begin Securitize KYC**.
+
 {% hint style="info" %}
-This step applies to Loan Officers only. Members skip it. Loan Officers, follow [SecuritizeID Identity Verification](securitize-id-verification.md) before you continue.
+This step applies to Loan Officers only. Members skip it. For the full Securitize steps, see [SecuritizeID Identity Verification](securitize-id-verification.md). You can sign out and come back at any time.
 {% endhint %}
 
 ## Homium approval
+
+For Loan Officers, the NMLS check and identity verification must clear first.
 
 After you finish setup, you see **That's everything we need**. Your account is waiting for approval. You can sign out and come back at any time.
 

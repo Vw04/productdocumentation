@@ -11,7 +11,7 @@
 ## Loan Origination
 
 * [Overview](loan-origination/overview.md)
-* [Loan Statuses](loan-origination/loan-statuses.md)
+* [Loan Phases](loan-origination/loan-phases.md)
 * [Prequalification and Fund Reservation](loan-origination/prequalification-and-fund-reservation.md)
 * [Create a Loan Application](loan-origination/create-a-loan-application.md)
 
