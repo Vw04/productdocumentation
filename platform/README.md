@@ -6,9 +6,9 @@ coverY: 0
 
 # Welcome to Homium
 
-This guide will walk Loan Officers and branch staff members through platform onboarding, getting set up, and how to get started. Each page walks you through one task.
+{% embed url="https://app-v2.homium.io/sign-in" %}
 
-
+This guide will walk Loan Officers and branch staff members through platform onboarding, getting set up, and how to get started. Each page walks you through key steps.
 
 {% content-ref url="getting-started/set-up-your-account.md" %}
 [set-up-your-account.md](getting-started/set-up-your-account.md)
