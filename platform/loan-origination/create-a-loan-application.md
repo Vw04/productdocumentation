@@ -19,7 +19,7 @@ description: Create a loan application and submit it for review.
 {% step %}
 ### Start the application
 
-On the **Applications** page, select **Create New Application**. You start every loan this way.
+On the **Applications** page, select the **Create New Application** in the top right part of the screen. You start every loan this way.
 
 <figure><img src="../.gitbook/assets/lo-09-start-application.png" alt="Applications page with the Create New Application button highlighted"><figcaption></figcaption></figure>
 
@@ -27,8 +27,6 @@ There are two starting points:
 
 * **A qualified loan from the prequalification stage.** For programs with prequalification conditions, the loan begins in a prequalification stage and moves to qualified once those conditions are met. After that, the Loan Officer creates the loan application from it. See [Prequalification and Fund Reservation](prequalification-and-fund-reservation.md).
 * **A new application.** For programs without prequalification conditions, you go straight to the application.
-
-<!-- TODO: confirm the label and location of the action that creates the application from a qualified loan -->
 
 The **Create New Application** dialog has three steps: **Loan Program**, **Property**, and **Loan Details**.
 
@@ -45,46 +43,36 @@ The **Create New Application** dialog has three steps: **Loan Program**, **Prope
 **Loan Details.** Fill in **Estimated Purchase Price**, **Estimated First Mortgage Amount**, **Loan Amount**, **Borrower Contribution Amount**, **Estimated Additional Financing**, and **Monthly Household Income**. Select **Create Prequalification**.
 
 <figure><img src="../.gitbook/assets/lo-09d-create-loan-details.png" alt="Create New Application dialog on the Loan Details step"><figcaption></figcaption></figure>
-
-<!-- TODO: confirm the final button label for programs without prequalification conditions -->
 {% endstep %}
+
 {% step %}
 ### Upload the loan file (MISMO)
 
 Upload the MISMO file.
-
-<!-- SCREENSHOT: lo-10-application-mismo.png | MISMO upload with file selected -->
 {% endstep %}
+
 {% step %}
 ### Confirm originator information
 
 Check the Loan Officer and branch shown on the loan.
-
-<!-- TODO: confirm field labels -->
-<!-- SCREENSHOT: lo-11-originator-info.png | Originator information screen -->
 {% endstep %}
+
 {% step %}
 ### Check property and loan information
 
 Review the details. Correct anything that is wrong or missing, including how title will be held and the property type.
-
-<!-- TODO: confirm field labels -->
-<!-- SCREENSHOT: lo-12-property-loan.png | Property and loan information screen -->
 {% endstep %}
+
 {% step %}
 ### Check liabilities
 
 Review the borrower's liabilities. Correct anything that is wrong or missing.
-
-<!-- SCREENSHOT: lo-13-liabilities.png | Liabilities screen -->
 {% endstep %}
+
 {% step %}
 ### Review and submit the initial application
 
 Save a draft if you are not ready. When it looks right, submit the initial application.
-
-<!-- TODO: confirm label for saving a draft and submitting -->
-<!-- SCREENSHOT: lo-14-initial-review.png | Initial application review screen -->
 {% endstep %}
 {% endstepper %}
 
