@@ -8,14 +8,27 @@ description: >-
 
 Members do not need a SecuritizeID. If you are a Member, go back to [Set Up Your Account](set-up-your-account.md).
 
-## Before you start
+## About identity verification
 
-Have these ready:
+Every Loan Officer who originates loans on Homium completes identity verification (KYC, or "know your customer") once. Homium uses Securitize, a third-party provider, to run it. Securitize checks your ID, confirms your address, and screens you against sanctions lists.
 
-* You have finished the **Terms** and **Profile** steps of account setup.
-* A phone that can receive SMS
-* A driver's license or passport
-* A camera or smartphone for the liveness check
+This is separate from the **NMLS license & sponsorship** check, which Homium runs for you and which usually takes up to 24 hours.
+
+## What you need
+
+Finish the **Terms** and **Profile** steps of account setup first. Then have these ready:
+
+* Your work email. Use the same email your Homium invite went to.
+* A phone that can receive text messages. Don't use a landline or a shared line.
+* A driver's license or passport.
+* Your home address and basic personal details.
+* A camera or smartphone for a quick selfie.
+
+## How long it takes
+
+Completing the steps takes about 5 to 10 minutes. Most checks finish soon after. If Securitize needs a manual review, it can take up to 1 to 2 business days. You can sign out and come back at any time. Homium reviews and activates your account after both checks clear.
+
+<!-- TODO: confirm typical KYC timing from Homium LO onboarding experience -->
 
 ## Start from Homium
 
@@ -47,4 +60,17 @@ Approve the request that lets Homium use your verified identity.
 
 Upload an ID and take a quick selfie.
 
-You can sign out and come back at any time. When you finish, return to [Set Up Your Account](set-up-your-account.md) to continue with Homium approval.
+{% hint style="info" %}
+During the selfie step, you may see an option to create a Sumsub ID. You don't need it. Leave the box unchecked.
+{% endhint %}
+
+When you finish, return to [Set Up Your Account](set-up-your-account.md) to continue with Homium approval.
+
+<!-- TODO: confirm the Sumsub ID checkbox still appears in v2 -->
+
+## Questions and help
+
+* **Phone number changes or locked out of Securitize:** email investorsupport@securitize.io.
+* **Anything else, including approval status:** email support@homium.io.
+
+<!-- TODO: confirm investorsupport@securitize.io is still the right contact for originator users -->
