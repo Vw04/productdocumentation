@@ -4,16 +4,11 @@ description: Fix common login, approval, program, and loan access problems.
 
 # Troubleshooting Access
 
-**Who this is for:** All users
-
 ## Login and 2FA issues
 
 * Check that you are using the email address your invite was sent to.
 * Check the time on your phone. A wrong clock can make 2FA codes fail.
 * If you lost your 2FA device, email support@homium.io.
-
-<!-- SCREENSHOT: ts-01-login-error.png | Login screen showing an error -->
-<!-- TODO: confirm password reset steps and label -->
 
 ## Stuck on pending approval
 

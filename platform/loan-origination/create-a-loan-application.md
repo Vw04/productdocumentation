@@ -4,14 +4,14 @@ description: Create a loan application and submit it for review.
 
 # Create a Loan Application
 
-**Who this is for:** Loan Officers and Members with Can Edit or Full Access
+**Who this is for:** Loan Officers and Members with Can Edit or Full Access (on behalf of a Loan Officer)
 
 ## Before you start
 
 * You have Can Edit or Full Access on the branch.
 * You have the borrower's MISMO file, or a qualified loan from the prequalification stage.
-* You know which Loan Officer will own the loan. Every loan belongs to one Loan Officer and one branch.
-* Loans can't be deleted. You can save a draft before the initial submission.
+* For non-LO members, you know which Loan Officer will own the loan. Every loan belongs to one Loan Officer and one branch.
+* You can save a draft before the initial submission.
 
 ## Steps
 
@@ -25,22 +25,22 @@ On the **Applications** page, select the **Create New Application** in the top r
 
 There are two starting points:
 
-* **A qualified loan from the prequalification stage.** For programs with prequalification conditions, the loan begins in a prequalification stage and moves to qualified once those conditions are met. After that, the Loan Officer creates the loan application from it. See [Prequalification and Fund Reservation](prequalification-and-fund-reservation.md).
-* **A new application.** For programs without prequalification conditions, you go straight to the application.
+* **A qualified loan from the prequalification stage:** For programs with prequalification conditions, the loan begins in a prequalification stage and moves to qualified once those conditions are met. After that, the Loan Officer creates the loan application from it. See [Prequalification and Fund Reservation](prequalification-and-fund-reservation.md).
+* **A new application:** For programs without prequalification conditions, you go straight to the application.
 
 The **Create New Application** dialog has three steps: **Loan Program**, **Property**, and **Loan Details**.
 
-**Loan Program.** Choose a **Loan Product**. Then choose a loan type under **Select Loan Type**. Programs with prequalification conditions show **Prequalification Required**. Select **Next**.
+**Loan Program:** Choose a **Loan Product**. Then choose a loan type under **Select Loan Type**. Programs with prequalification conditions show **Prequalification Required**. Select **Next**.
 
 <figure><img src="../.gitbook/assets/lo-09a-create-loan-program.png" alt="Create New Application dialog on the Loan Program step"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/lo-09b-create-program-list.png" alt="Loan type list with Prequalification Required labels, program names hidden"><figcaption></figcaption></figure>
 
-**Property.** Enter **First Name**, **Middle Name**, and **Last Name**. A MISMO upload later replaces the name with the name on the file. Select the **State** and **County** of the property. Select **Next**.
+**Property:** Enter **First Name**, **Middle Name**, and **Last Name**. A MISMO upload later replaces the name with the name on the file. Select the **State** and **County** of the property. Select **Next**.
 
 <figure><img src="../.gitbook/assets/lo-09c-create-property.png" alt="Create New Application dialog on the Property step"><figcaption></figcaption></figure>
 
-**Loan Details.** Fill in **Estimated Purchase Price**, **Estimated First Mortgage Amount**, **Loan Amount**, **Borrower Contribution Amount**, **Estimated Additional Financing**, and **Monthly Household Income**. Select **Create Prequalification**.
+**Loan Details:** Fill in **Estimated Purchase Price**, **Estimated First Mortgage Amount**, **Loan Amount**, **Borrower Contribution Amount**, **Estimated Additional Financing**, and **Monthly Household Income**. Select **Create Prequalification**.
 
 <figure><img src="../.gitbook/assets/lo-09d-create-loan-details.png" alt="Create New Application dialog on the Loan Details step"><figcaption></figcaption></figure>
 {% endstep %}
