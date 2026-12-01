@@ -12,13 +12,11 @@ Only Loan Officers do. Members skip it. See [SecuritizeID Identity Verification]
 
 ## How long does account approval take?
 
-The Homium team approves new accounts. If you have waited longer than you expected, email support@homium.io.
-
-<!-- TODO: confirm typical approval time -->
+The Homium team approves new accounts and may take up to 24 hours. If you have waited longer than expected, email support@homium.io.
 
 ## Why can't I see a loan program?
 
-You see a program only if Guild is enabled for it in that state, your branch is enabled for it, and you are licensed in that state. See [Troubleshooting Access](../getting-started/troubleshooting-access.md).
+You see a program only if Guild is enabled for it in that state, your branch is enabled for it, and if you are licensed in that state. See [Troubleshooting Access](../getting-started/troubleshooting-access.md).
 
 ## Why can't I see or edit a loan?
 

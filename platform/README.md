@@ -1,10 +1,14 @@
 ---
 description: Get set up and originate loans on the Homium loan origination platform.
+cover: .gitbook/assets/hero-american-dream.jpg
+coverY: 0
 ---
 
 # Welcome to Homium
 
 This guide will walk Loan Officers and branch staff members through platform onboarding, getting set up, and how to get started. Each page walks you through one task.
+
+
 
 {% content-ref url="getting-started/set-up-your-account.md" %}
 [set-up-your-account.md](getting-started/set-up-your-account.md)
