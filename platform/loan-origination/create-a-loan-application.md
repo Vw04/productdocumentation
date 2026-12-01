@@ -90,12 +90,12 @@ Save a draft if you are not ready. When it looks right, submit the initial appli
 
 ## What happens next
 
-After the initial submission, Homium reviews the application. For what happens from there, see [After you submit](overview.md#after-you-submit). To check where a loan stands, see [Loan Statuses](loan-statuses.md).
+After the initial submission, Homium reviews the application. For what happens from there, see [After you submit](overview.md#after-you-submit). To check which phase a loan is in, see [Loan Phases](loan-phases.md).
 
 ## Common issues
 
 {% hint style="info" %}
-**I can't find the loan.** Open it from Home / Guild Mortgage / Applications. Check your access level. Email support@homium.io if it still does not show.
+**I can't find the loan.** Go to the **Applications** page. Use the **All**, **Applications**, and **Prequalifications** tabs, or search by borrower, loan ID, city, address, or ZIP. If it still does not show, check your access level and email support@homium.io.
 {% endhint %}
 
 {% hint style="info" %}
