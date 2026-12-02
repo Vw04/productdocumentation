@@ -24,18 +24,18 @@ A Loan Officer sees a loan program only if all three are true:
 * Your branch is enabled for that program.
 * You are licensed in that state.
 
-If one of these is missing, you will not see the program. Email support@homium.io to check.
+If one of these is missing, you will not see the program. Email [support@homium.io](mailto:support@homium.io) to check.
 
 ## I can't see or edit a loan
 
 Every loan belongs to one Loan Officer and one branch. What you can do depends on your access level: View Only, Can Edit, or Full Access. Access is set per branch and can differ by Loan Officer.
 
-If you need more access, email support@homium.io.
+If you need more access, email [support@homium.io](mailto:support@homium.io).
 
 ## My invite link expired
 
-Invite links expire and work only once. Email support@homium.io for a new invite.
+Invite links expire and work only once. Email [support@homium.io](mailto:support@homium.io) for a new invite.
 
 ## Contact support
 
-Email support@homium.io. Include your name, your role, your branch, and a short description of the problem. For a loan issue, include the loan number.
+Email [support@homium.io](mailto:support@homium.io). Include your name, your role, your branch, and a short description of the problem. For a loan issue, include the loan number.

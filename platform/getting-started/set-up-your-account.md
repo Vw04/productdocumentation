@@ -23,7 +23,7 @@ Loan access comes in three levels:
 * **Can Edit** (May include ability to create new loan applications, submit loan applications, and withdraw loan applications)
 * **Full Access**
 
-Access is set per branch. It can differ by Loan Officer. Please contact support@homium.io for any questions or permissioning adjustments.
+Access is set per branch. It can differ by Loan Officer. Please contact [support@homium.io](mailto:support@homium.io) for any questions or permission adjustments.
 
 ## 1. Accept your invite
 
@@ -33,7 +33,7 @@ Open the invite email. Select **Set up your account**. If the button doesn't wor
 
 <figure><img src="../.gitbook/assets/gs-01b-invite-email-member.png" alt="Standard user invite email with a Set up your account button"><figcaption><p>Branch staff members: this is what your invite looks like.</p></figcaption></figure>
 
-The link expires and works only once. If it has expired, email support@homium.io for a new invite.
+The link expires and works only once. If it has expired, email [support@homium.io](mailto:support@homium.io) for a new invite.
 
 ## 2. Accept the terms
 
@@ -98,4 +98,4 @@ On your first sign-in, you see **Add two-factor authentication**. It is optional
 
 <figure><img src="../.gitbook/assets/gs-03-2fa-setup.png" alt="Two-factor setup dialog with QR code and 6-digit code field"><figcaption></figcaption></figure>
 
-To change your role or access, or for any set up related questions, please email support@homium.io.
+To change your role or access, or for any set up related questions, please email [support@homium.io](mailto:support@homium.io).

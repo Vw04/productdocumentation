@@ -141,21 +141,21 @@ The application continues with **Appraisal**, **Application Documents Upload**, 
 ## Common issues
 
 {% hint style="info" %}
-**I can't submit.** Check that you have Can Edit or Full Access. Email support@homium.io to change access.
+**I can't submit.** Check that you have Can Edit or Full Access. Email [support@homium.io](mailto:support@homium.io) to change access.
 {% endhint %}
 
 {% hint style="info" %}
-**The file will not upload.** Check that it is an XML file under 5MB. Try again. If it still fails, email support@homium.io.
+**The file will not upload.** Check that it is an XML file under 5MB. Try again. If it still fails, email [support@homium.io](mailto:support@homium.io).
 {% endhint %}
 
 {% hint style="info" %}
-**I can't find the loan.** Go to the **Applications** page. Use the **All**, **Applications**, and **Prequalifications** tabs, or search by borrower, loan ID, city, address, or ZIP. If it still does not show, check your access level and email support@homium.io.
+**I can't find the loan.** Go to the **Applications** page. Use the **All**, **Applications**, and **Prequalifications** tabs, or search by borrower, loan ID, city, address, or ZIP. If it still does not show, check your access level and email [support@homium.io](mailto:support@homium.io).
 {% endhint %}
 
 {% hint style="info" %}
-**I can't edit the loan.** You need Can Edit or Full Access. Email support@homium.io to change access.
+**I can't edit the loan.** You need Can Edit or Full Access. Email [support@homium.io](mailto:support@homium.io) to change access.
 {% endhint %}
 
 {% hint style="info" %}
-**I need to remove a loan.** Loans can't be deleted. Contact support@homium.io.
+**I need to remove a loan.** Contact [support@homium.io](mailto:support@homium.io).
 {% endhint %}

@@ -18,5 +18,4 @@ This guide will walk Loan Officers and branch staff members through platform onb
 [create-a-loan-application.md](loan-origination/create-a-loan-application.md)
 {% endcontent-ref %}
 
-Need help? Email support@homium.io.
-
+Need help? Email [support@homium.io](mailto:support@homium.io).
